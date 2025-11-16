@@ -1,7 +1,7 @@
 * [[Home]]
-* [[Requerimientos]]
-**[[Requerimientos Funcinales (RF)]]**
-**[[Requerimientos No Funcinales]]
+* **Requerimientos**
+  * [[Requerimientos Funcionales]]
+  * [[Requerimientos No Funcionales]]
 * [[Historias de Usuario]]
 * [[Escenarios de Calidad]]
 * [[Diagramas]]
