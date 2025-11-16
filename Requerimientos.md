@@ -22,9 +22,9 @@ Estos requerimientos definen los criterios de calidad y las restricciones del si
 
 | ID | Atributo | Descripción |
 | :--- | :--- | :--- |
-| **RNF01** | Seguridad. | Contraseñas con hash robusto [cite: 13][cite_start]; endpoints protegidos por token y rol. |
+| **RNF01** | Seguridad. | Contraseñas con hash robusto ; endpoints protegidos por token y rol. |
 | **RNF02** | Desempeño. | Promedio de respuesta **≤ 3 segundos** con 20 usuarios concurrentes consultando disponibilidad. |
-| **RNF03** | Confiabilidad. | Manejo consistente de errores en JSON [cite: 15][cite_start]; sin fugas de stacktrace. |
+| **RNF03** | Confiabilidad. | Manejo consistente de errores en JSON; sin fugas de stacktrace. |
 | **RNF04** | Mantenibilidad. | Separación por módulos (Identidades, Recursos, Agenda, Notificaciones) y puertos/repositorios. |
 | **RNF05** | Trazabilidad. | Auditoría de operaciones críticas (agendar, anular, bloquear, ingreso/salida). |
 | **RNF06** | Sesión. | Expiración por inactividad (p. ej., 30 minutos) y renovación transparente. |
