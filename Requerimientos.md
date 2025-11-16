@@ -13,7 +13,7 @@ Estos requerimientos definen lo que el sistema debe hacer y se organizaron por f
 | **RF07** | Bloqueo y desbloqueo de recursos/laboratorios por mantenimiento (profesor). | Catálogo de Recursos. |
 | **RF08** | Alertas: confirmaciones, recordatorios, cancelaciones y avisos por mantenimiento. | Pasarela de Mensajería. |
 | **RF09** | Historial personal de reservas del usuario y estados (Programada, En curso, Completada, Cancelada, Expirada). | Agenda. |
-| **RF10** | Lista de espera por franja: si se libera, se notifica al siguiente[cite: 11]. | [cite_start]Motor de Agenda. |
+| **RF10** | Lista de espera por franja: si se libera, se notifica al siguiente. | Motor de Agenda. |
 
 ---
 ## Requerimientos No Funcionales (RNF)
