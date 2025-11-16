@@ -36,5 +36,3 @@ Como profesor, quiero bloquear recursos/labs por mantenimiento.
 | **HU07** | Lista de espera. | Unirme a la lista de espera de un slot lleno. | Orden por llegada. Al liberarse, notifica al primero con ventana de confirmación. Si confirma, se crea reserva; si no, pasa al siguiente. |
 | **HU08** | Mis reservas. | Ver mis reservas y su estado. | Próximas y pasadas ordenadas por fecha. Acciones disponibles según estado. |
 
----
-[[Home | Volver al Índice Principal]]
