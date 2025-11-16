@@ -1,5 +1,7 @@
 * [[Home]]
 * [[Requerimientos]]
+**[[Requerimientos Funcinales]]
+**[[Requerimientos No Funcinales]]
 * [[Historias de Usuario]]
 * [[Escenarios de Calidad]]
 * [[Diagramas]]
