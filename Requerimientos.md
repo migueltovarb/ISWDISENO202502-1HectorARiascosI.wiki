@@ -1,4 +1,4 @@
-# Requerimientos Funcionales (RF)
+## Requerimientos Funcionales (RF)
 
 Estos requerimientos definen lo que el sistema debe hacer y se organizaron por funcionalidad clave.
 
@@ -16,4 +16,20 @@ Estos requerimientos definen lo que el sistema debe hacer y se organizaron por f
 | **RF10** | [cite_start]Lista de espera por franja: si se libera, se notifica al siguiente[cite: 11]. | [cite_start]Motor de Agenda[cite: 11]. |
 
 ---
+## Requerimientos No Funcionales (RNF)
+
+Estos requerimientos definen los criterios de calidad y las restricciones del sistema.
+
+| ID | Atributo | Descripción |
+| :--- | :--- | :--- |
+| **RNF01** | [cite_start]Seguridad[cite: 13]. | [cite_start]Contraseñas con hash robusto [cite: 13][cite_start]; endpoints protegidos por token y rol[cite: 13]. |
+| **RNF02** | [cite_start]Desempeño[cite: 14]. | [cite_start]Promedio de respuesta **≤ 3 segundos** con 20 usuarios concurrentes consultando disponibilidad[cite: 14]. |
+| **RNF03** | [cite_start]Confiabilidad[cite: 15]. | [cite_start]Manejo consistente de errores en JSON [cite: 15][cite_start]; sin fugas de stacktrace[cite: 15]. |
+| **RNF04** | [cite_start]Mantenibilidad[cite: 16]. | [cite_start]Separación por módulos (Identidades, Recursos, Agenda, Notificaciones) y puertos/repositorios[cite: 16]. |
+| **RNF05** | [cite_start]Trazabilidad[cite: 16]. | [cite_start]Auditoría de operaciones críticas (agendar, anular, bloquear, ingreso/salida)[cite: 16]. |
+| **RNF06** | [cite_start]Sesión[cite: 17]. | [cite_start]Expiración por inactividad (p. ej., 30 minutos) y renovación transparente[cite: 17]. |
+| **RNF07** | [cite_start]Disponibilidad[cite: 17]. | [cite_start]Servicio de mensajería desacoplado (reintentos y registro en caso de fallo)[cite: 18]. |
+
+---
+
 [[Home | Volver al Índice Principal]]
