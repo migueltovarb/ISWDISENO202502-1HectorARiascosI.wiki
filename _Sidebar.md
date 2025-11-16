@@ -1,5 +1,5 @@
 * [[Home]]
-* **Requerimientos**
+* [[Requerimientos]]
   * [[Requerimientos Funcionales (RF)]]
   * [[Requerimientos No Funcionales]]
 * [[Historias de Usuario]]
