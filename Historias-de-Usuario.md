@@ -1,38 +1,91 @@
-# Historias de Usuario (HU) y Criterios de Aceptación
+# Historias de Usuario (HU)
 
-Las historias de usuario describen la funcionalidad desde la perspectiva del usuario final, detallando las condiciones para considerarlas implementadas con éxito.
+Aquí se detallan las historias de usuario del sistema, incluyendo su descripción y criterios de aceptación, extraídas del documento de requerimientos.
+
+---
 
 ## HU01 – Ingreso
-Como usuario, quiero registrarme e ingresar para usar la plataforma.
 
-* **Criterios clave:**
-    * Email único; contraseña de al menos 8 caracteres; rol requerido.
-    * Login válido devuelve **token + rol**.
-    * Datos sensibles no son devueltos.
+| Identificador | HU01 |
+| :------------ | :---- |
+| **Nombre** | Ingreso |
+| **Descripción** | Como usuario, quiero registrarme e ingresar para usar la plataforma. |
+| **Criterios de Aceptación** | * Email único; contraseña ≥ 8; rol requerido. <br> * Login válido → token + rol. <br> * Datos sensibles no se devuelven. |
+| **Wireframe** | |
+
+---
+
+## HU02 – Ver capacidad horaria
+
+| Identificador | HU02 |
+| :------------ | :---- |
+| **Nombre** | Ver capacidad horaria |
+| **Descripción** | Como estudiante/profesor, quiero ver franjas disponibles por laboratorio/recurso. |
+| **Criterios de Aceptación** | * Filtros: laboratorio, fecha, tipo de recurso. <br> * Solo muestra slots libres (considera reservas y bloqueos). <br> * Si no hay disponibilidad, mensaje claro. |
+| **Wireframe** | |
+
+---
 
 ## HU03 – Agendar franja
-Como estudiante, quiero reservar un recurso en una franja específica.
 
-* **Criterios clave:**
-    * Requiere sesión y valida que el slot siga libre al agendar.
-    * Crea reserva en estado **"Programada"** y envía confirmación.
-    * En conflicto de disponibilidad, retorna código **409**; en éxito, retorna **201** con datos de la reserva.
+| Identificador | HU03 |
+| :------------ | :---- |
+| **Nombre** | Agendar franja |
+| **Descripción** | Como estudiante, quiero reservar un recurso en una franja específica. |
+| **Criterios de Aceptación** | * Requiere sesión; valida que el slot siga libre. <br> * Crea reserva “Programada”; envía confirmación. <br> * En conflicto → 409; éxito → 201 con datos de la reserva. |
+| **Wireframe** | |
+
+---
+
+## HU04 – Anular reserva
+
+| Identificador | HU04 |
+| :------------ | :---- |
+| **Nombre** | Anular reserva |
+| **Descripción** | Como estudiante, quiero anular mi reserva antes del inicio. |
+| **Criterios de Aceptación** | * Solo dueño; si inició, no permite. <br> * Cambia a “Cancelada”; envía alerta. |
+| **Wireframe** | |
+
+---
+
+## HU05 – Ingreso/Salida
+
+| Identificador | HU05 |
+| :------------ | :---- |
+| **Nombre** | Ingreso/Salida |
+| **Descripción** | Como estudiante, quiero registrar ingreso/salida en la franja. |
+| **Criterios de Aceptación** | * Ingreso permitido de T-10 a T+10 min; si no, “Expirada”. <br> * Al salir, pasa a “Completada”. |
+| **Wireframe** | |
+
+---
 
 ## HU06 – Bloquear recursos (profesor)
-Como profesor, quiero bloquear recursos/labs por mantenimiento.
 
-* **Criterios clave:**
-    * Permite seleccionar alcance, rango de fechas y motivo.
-    * Afecta la disponibilidad.
-    * Reservas futuras afectadas pasan a “Cancelada por mantenimiento” y se notifica al estudiante.
+| Identificador | HU06 |
+| :------------ | :---- |
+| **Nombre** | Bloquear recursos (profesor) |
+| **Descripción** | Como profesor, quiero bloquear recursos/labs por mantenimiento. |
+| **Criterios de Aceptación** | * Selecciona alcance, rango y motivo. <br> * Afecta disponibilidad; reservas futuras afectadas pasan a “Cancelada por mantenimiento” y se notifica. |
+| **Wireframe** | |
 
-## Otras Historias de Usuario
+---
 
-| ID | Nombre | Resumen de Requerimiento | Criterios de Aceptación Clave |
-| :--- | :--- | :--- | :--- |
-| **HU02** | Ver capacidad horaria. | Ver franjas disponibles por laboratorio/recurso. | Filtros por laboratorio, fecha, tipo de recurso. Solo muestra slots libres. |
-| **HU04** | Anular reserva. | Anular mi reserva antes del inicio. | Solo el dueño puede anular; si inició, no se permite. Cambia a **“Cancelada”** y envía alerta. |
-| **HU05** | Ingreso/Salida. | Registrar ingreso/salida en la franja. | Ingreso permitido de T-10 a T+10 min; fuera de eso, “Expirada”. Al salir, pasa a “Completada”. |
-| **HU07** | Lista de espera. | Unirme a la lista de espera de un slot lleno. | Orden por llegada. Al liberarse, notifica al primero con ventana de confirmación. Si confirma, se crea reserva; si no, pasa al siguiente. |
-| **HU08** | Mis reservas. | Ver mis reservas y su estado. | Próximas y pasadas ordenadas por fecha. Acciones disponibles según estado. |
+## HU07 – Lista de espera
 
+| Identificador | HU07 |
+| :------------ | :---- |
+| **Nombre** | Lista de espera |
+| **Descripción** | Como estudiante, quiero unirme a la lista de espera de un slot lleno. |
+| **Criterios de Aceptación** | * Orden por llegada; al liberarse, se notifica al primero con ventana de confirmación. <br> * Si confirma a tiempo → se crea la reserva; si no → pasa al siguiente. |
+| **Wireframe** | |
+
+---
+
+## HU08 – Mis reservas
+
+| Identificador | HU08 |
+| :------------ | :---- |
+| **Nombre** | Mis reservas |
+| **Descripción** | Como usuario, quiero ver mis reservas y su estado. |
+| **Criterios de Aceptación** | * Próximas y pasadas ordenadas por fecha. <br> * Acciones disponibles según estado (anular, registrar ingreso). |
+| **Wireframe** | |
