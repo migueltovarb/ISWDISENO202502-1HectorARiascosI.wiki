@@ -29,7 +29,3 @@ Estos requerimientos definen los criterios de calidad y las restricciones del si
 | **RNF05** | [cite_start]Trazabilidad[cite: 16]. | [cite_start]Auditoría de operaciones críticas (agendar, anular, bloquear, ingreso/salida)[cite: 16]. |
 | **RNF06** | [cite_start]Sesión[cite: 17]. | [cite_start]Expiración por inactividad (p. ej., 30 minutos) y renovación transparente[cite: 17]. |
 | **RNF07** | [cite_start]Disponibilidad[cite: 17]. | [cite_start]Servicio de mensajería desacoplado (reintentos y registro en caso de fallo)[cite: 18]. |
-
----
-
-[[Home | Volver al Índice Principal]]
