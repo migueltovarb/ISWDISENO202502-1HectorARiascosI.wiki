@@ -27,4 +27,4 @@ A continuación se presentan las vistas del modelo de clases.
 
 ## Diagrama de Despliegue
 
-
+<img width="549" height="372" alt="Segundo Diagrama Vista de Despliegue" src="https://github.com/user-attachments/assets/b1d8f62e-0084-4e4b-9762-ace8a9dcee6e" />
