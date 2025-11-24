@@ -10,7 +10,7 @@ En esta sección se encuentran los diagramas arquitectónicos y de diseño del S
 
 ## Diagrama de Componentes
 
-<img width="465" height="403" alt="Segundo Diagrama de Componentes" src="https://github.com/user-attachments/assets/a1485a6e-5048-460c-9d1e-432a76ae66e3" />
+<img width="573" height="322" alt="Segundo Diagrama de Componenetes Corregido" src="https://github.com/user-attachments/assets/8bd97957-f44f-4378-8154-7ec02b1dcc8a" />
 
 ## Diagrama de Clases
 
